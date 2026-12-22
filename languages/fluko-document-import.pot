@@ -1,0 +1,1464 @@
+# Copyright (C) 2026 Vitalii Hura
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fluko Document Import 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fluko-document-import\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-22T16:38:16+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: fluko-document-import\n"
+
+#. Plugin Name of the plugin
+#: fluko-document-import.php
+msgid "Fluko Document Import"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: fluko-document-import.php
+msgid "https://github.com/vitaliihura/fluko-document-import-pb"
+msgstr ""
+
+#. Description of the plugin
+#: fluko-document-import.php
+msgid "Turn a large Word, PDF, Markdown or Google document into linked pages and update the same pages from the next version."
+msgstr ""
+
+#. Author of the plugin
+#: fluko-document-import.php
+msgid "Vitalii Hura"
+msgstr ""
+
+#. Author URI of the plugin
+#: fluko-document-import.php
+msgid "https://vitaliihura.com"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:61
+msgid "The import is being undone. Keep this page open. If you close it, the work waits and goes on when you come back."
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:62
+msgid "The pages are being updated. Keep this page open. If you close it, the update waits and goes on when you come back."
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:63
+msgid "The pages are being created. Keep this page open. If you close it, the import waits and goes on when you come back."
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:73
+msgid "Stop and undo"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:92
+#: src/Admin/DocumentScreen.php:261
+msgid "All documents"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:99
+msgid "Publishing..."
+msgstr ""
+
+#. translators: %s: number of pages.
+#: src/Admin/DocumentScreen.php:102
+#, php-format
+msgid "Publish %s page? Visitors will see it right away."
+msgid_plural "Publish %s pages? Visitors will see them right away."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of pages.
+#: src/Admin/DocumentScreen.php:105
+#, php-format
+msgid "Publish all: %s"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:109
+msgid "Preview"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:109
+msgid "View"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:112
+#: src/Admin/DocumentScreen.php:243
+msgid "Undo the import"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:121
+msgid "New version of the file"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:122
+msgid "Upload the changed document to update these pages. Addresses and edits made on the site stay, and the next screen shows every change before it happens."
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:126
+#: src/Admin/DocumentsTab.php:100
+#: src/Admin/PreviewScreen.php:277
+msgid "Pages"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:127
+msgid "No longer in the file"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:127
+msgid "These pages came from earlier versions of the document. They stay on the site until you delete them."
+msgstr ""
+
+#. translators: %s: title of a page.
+#: src/Admin/DocumentScreen.php:162
+#, php-format
+msgid "Edit the page \"%s\""
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:163
+msgid "Edit"
+msgstr ""
+
+#. translators: 1, 2 and 3: numbers of pages.
+#: src/Admin/DocumentScreen.php:186
+#, php-format
+msgid "Last update. New pages: %1$s, updated: %2$s, left with the text of the site: %3$s."
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:202
+msgid "Undo the import?"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:203
+#: src/Admin/UpdateSummary.php:72
+msgid "Close"
+msgstr ""
+
+#. translators: %s: number of pages.
+#: src/Admin/DocumentScreen.php:211
+#, php-format
+msgid "Pages that move to the trash: %s"
+msgstr ""
+
+#. translators: %s: number of pages.
+#: src/Admin/DocumentScreen.php:215
+#, php-format
+msgid "Pages deleted for good, because this site has no trash: %s"
+msgstr ""
+
+#. translators: %s: number of pages.
+#: src/Admin/DocumentScreen.php:219
+#, php-format
+msgid "Pages that get their old text back: %s"
+msgstr ""
+
+#. translators: %s: number of pages.
+#: src/Admin/DocumentScreen.php:223
+#, php-format
+msgid "Visitors can see now: %s of them"
+msgstr ""
+
+#. translators: %s: number of pages.
+#: src/Admin/DocumentScreen.php:227
+#, php-format
+msgid "Pages that stay, because other pages are under them: %s"
+msgstr ""
+
+#. translators: %s: number of pages.
+#: src/Admin/DocumentScreen.php:231
+#, php-format
+msgid "Pages changed after the import, they stay: %s"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:236
+msgid "Undo the changed pages too, the changes will be lost"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:238
+msgid "Pictures stay in the media library."
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:242
+msgid "Keep the pages"
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:243
+msgid "Undoing..."
+msgstr ""
+
+#: src/Admin/DocumentScreen.php:260
+msgid "This document is not in the list any more."
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:37
+msgid "Import a document"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:38
+msgid "Choose a file or paste a link. The next screen shows which pages it turns into, and nothing is created until you confirm."
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:40
+msgid "Turn on JavaScript in the browser to import documents."
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:55
+msgid "Uploaded, not imported yet"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:56
+msgid "These files are deleted from the server after three days."
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:62
+msgid "Go on reading"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:62
+msgid "Open preview"
+msgstr ""
+
+#. translators: %s: file name.
+#: src/Admin/DocumentsTab.php:66
+#, php-format
+msgid "Delete the file %s"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:67
+msgid "Delete"
+msgstr ""
+
+#. translators: %s: title of a document.
+#: src/Admin/DocumentsTab.php:72
+#, php-format
+msgid "New version of \"%s\""
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:94
+#: src/Admin/SettingsPage.php:135
+msgid "Documents"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:98
+msgid "Document"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:99
+msgid "Last import"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:101
+#: src/Kernel/Admin/Diagnostics.php:110
+msgid "Status"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:127
+msgid "Pages of the list"
+msgstr ""
+
+#. translators: 1: current page, 2: number of pages.
+#: src/Admin/DocumentsTab.php:131
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:136
+msgid "Previous"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:139
+msgid "Next"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:152
+msgid "Import not finished"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:153
+msgid "Import stopped"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:154
+msgid "Undo not finished"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:155
+msgid "Drafts"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:156
+msgid "Partly published"
+msgstr ""
+
+#: src/Admin/DocumentsTab.php:157
+msgid "Published"
+msgstr ""
+
+#: src/Admin/Labels.php:19
+msgid "The file could not be opened. Upload it again."
+msgstr ""
+
+#: src/Admin/Labels.php:20
+msgid "This kind of file cannot be imported. Choose a Word document (.docx), a PDF, a Markdown file (.md) or a .zip archive with Markdown files and pictures."
+msgstr ""
+
+#: src/Admin/Labels.php:21
+msgid "The text is in an old encoding. Open the file in a text editor, save it as UTF-8 and upload it again."
+msgstr ""
+
+#: src/Admin/Labels.php:22
+msgid "This is the old .doc format. Open the file in Word, choose File > Save As and pick Word Document (.docx)."
+msgstr ""
+
+#: src/Admin/Labels.php:23
+msgid "The document is protected with a password. In Word remove it in File > Info > Protect Document, save the file and upload it again."
+msgstr ""
+
+#: src/Admin/Labels.php:24
+msgid "The document is too large to read. Split it into several files and import them one by one."
+msgstr ""
+
+#: src/Admin/Labels.php:25
+msgid "The document is damaged. Open it in Word, save a new copy and upload the copy."
+msgstr ""
+
+#: src/Admin/Labels.php:26
+msgid "The document contains code that Word never writes, so it was not opened. Save a new copy in Word and upload the copy."
+msgstr ""
+
+#: src/Admin/Labels.php:27
+msgid "The server stops at the same place of the file every time. What has been read is kept. Ask the hosting provider to raise memory_limit of PHP, then continue."
+msgstr ""
+
+#: src/Admin/Labels.php:28
+msgid "No text was found in the document. Check that this is the right file."
+msgstr ""
+
+#: src/Admin/Labels.php:35
+msgid "This import does not exist any more. Go back to the list of documents."
+msgstr ""
+
+#: src/Admin/Labels.php:36
+msgid "This import has already started. Go back to the list of documents."
+msgstr ""
+
+#: src/Admin/Labels.php:37
+msgid "A page could not be saved. Try again or undo the import. The reason is in the plugin log on the Diagnostics tab."
+msgstr ""
+
+#: src/Admin/Labels.php:38
+msgid "Only the last import of a document can be undone."
+msgstr ""
+
+#: src/Admin/Labels.php:39
+msgid "These pages are made in a page builder that is turned off now. Turn its plugin on and try again."
+msgstr ""
+
+#: src/Admin/Labels.php:40
+msgid "The last import of this document is not finished. Open the document, finish or undo it, then upload the new version."
+msgstr ""
+
+#: src/Admin/Labels.php:41
+msgid "This import cannot be undone."
+msgstr ""
+
+#: src/Admin/Labels.php:42
+msgid "This link does not lead to a document. Copy the address of a Google document from the browser, or a direct https link to a .docx, .md or .zip file."
+msgstr ""
+
+#: src/Admin/Labels.php:43
+msgid "The document is not open for everyone who has the link. In Google Docs press Share and choose Anyone with the link under General access."
+msgstr ""
+
+#: src/Admin/Labels.php:44
+msgid "There is no document at this address any more. Check the link."
+msgstr ""
+
+#: src/Admin/Labels.php:45
+msgid "The document could not be downloaded. Try again in a few minutes, and if it repeats, download the file yourself and upload it."
+msgstr ""
+
+#: src/Admin/Labels.php:46
+msgid "The user who turned the checks on is not an administrator any more. Save the settings of the checks again."
+msgstr ""
+
+#: src/Admin/Labels.php:59
+#: src/Api/ImportController.php:151
+msgid "Something went wrong. The reason is in the plugin log on the Diagnostics tab."
+msgstr ""
+
+#: src/Admin/Labels.php:66
+msgid "Formulas"
+msgstr ""
+
+#: src/Admin/Labels.php:67
+msgid "Charts"
+msgstr ""
+
+#: src/Admin/Labels.php:68
+msgid "SmartArt diagrams"
+msgstr ""
+
+#: src/Admin/Labels.php:69
+msgid "Drawn shapes"
+msgstr ""
+
+#: src/Admin/Labels.php:70
+msgid "Embedded objects"
+msgstr ""
+
+#: src/Admin/Labels.php:71
+msgid "Pictures in a format browsers do not show"
+msgstr ""
+
+#: src/Admin/Labels.php:72
+msgid "Pictures stored outside the file"
+msgstr ""
+
+#: src/Admin/Labels.php:73
+msgid "Cropped pictures"
+msgstr ""
+
+#: src/Admin/Labels.php:74
+msgid "Tables inside tables"
+msgstr ""
+
+#: src/Admin/Labels.php:75
+msgid "Symbols of special fonts"
+msgstr ""
+
+#: src/Admin/Labels.php:76
+msgid "Index or list of figures"
+msgstr ""
+
+#: src/Admin/Labels.php:77
+msgid "Comments"
+msgstr ""
+
+#: src/Admin/Labels.php:78
+msgid "Text deleted in tracked changes"
+msgstr ""
+
+#: src/Admin/Labels.php:79
+msgid "Hidden text"
+msgstr ""
+
+#: src/Admin/Labels.php:80
+msgid "Links to a place that does not exist"
+msgstr ""
+
+#: src/Admin/Labels.php:81
+msgid "Links to files on a computer"
+msgstr ""
+
+#: src/Admin/Labels.php:89
+msgid "The place is marked in the text, add a picture there by hand."
+msgstr ""
+
+#: src/Admin/Labels.php:90
+msgid "Left out, the text inside is kept."
+msgstr ""
+
+#: src/Admin/Labels.php:91
+msgid "Imported whole, without cropping."
+msgstr ""
+
+#: src/Admin/Labels.php:92
+msgid "Imported as text inside the cell."
+msgstr ""
+
+#: src/Admin/Labels.php:93
+msgid "Left out, the font has no matching character."
+msgstr ""
+
+#: src/Admin/Labels.php:94
+msgid "Left out, page numbers mean nothing on a site."
+msgstr ""
+
+#: src/Admin/Labels.php:95
+msgid "Left out on purpose, so that nothing private is published."
+msgstr ""
+
+#: src/Admin/Labels.php:96
+msgid "Imported as plain text without a link."
+msgstr ""
+
+#. translators: %s: number of pages.
+#: src/Admin/Labels.php:103
+#, php-format
+msgid "%s page"
+msgid_plural "%s pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Labels.php:109
+msgid "The server stopped before the file was read, most likely because of too little memory. Ask the hosting provider to raise the PHP memory limit to 256 MB, or split the document into two files."
+msgstr ""
+
+#: src/Admin/LinkCard.php:20
+msgid "Updates from the link"
+msgstr ""
+
+#: src/Admin/LinkCard.php:25
+msgid "Check for a new version"
+msgstr ""
+
+#: src/Admin/LinkCard.php:33
+msgid "When it has changed"
+msgstr ""
+
+#: src/Admin/LinkCard.php:39
+msgid "Pages edited on the site keep their text."
+msgstr ""
+
+#: src/Admin/LinkCard.php:48
+#: src/Kernel/Admin/Diagnostics.php:121
+#: src/Kernel/Admin/Diagnostics.php:219
+msgid "Save"
+msgstr ""
+
+#: src/Admin/LinkCard.php:49
+msgid "Downloading..."
+msgstr ""
+
+#: src/Admin/LinkCard.php:49
+msgid "Check now"
+msgstr ""
+
+#. translators: %s: date and time.
+#: src/Admin/LinkCard.php:62
+#, php-format
+msgid "Last check: %s."
+msgstr ""
+
+#: src/Admin/LinkCard.php:68
+msgid "Only by hand"
+msgstr ""
+
+#: src/Admin/LinkCard.php:69
+msgid "Every hour"
+msgstr ""
+
+#: src/Admin/LinkCard.php:70
+msgid "Every day"
+msgstr ""
+
+#: src/Admin/LinkCard.php:71
+msgid "Every week"
+msgstr ""
+
+#: src/Admin/LinkCard.php:78
+msgid "Update the pages and email me"
+msgstr ""
+
+#: src/Admin/LinkCard.php:79
+msgid "Update the pages, email me only about problems"
+msgstr ""
+
+#: src/Admin/LinkCard.php:80
+msgid "Only email me, I will update the pages myself"
+msgstr ""
+
+#: src/Admin/LossList.php:37
+msgid "Differences from the file"
+msgstr ""
+
+#: src/Admin/LossList.php:38
+msgid "A page cannot hold everything a document can. Look at the places with a yellow dot after the import."
+msgstr ""
+
+#: src/Admin/LossList.php:47
+msgid "Show the places"
+msgstr ""
+
+#: src/Admin/LossList.php:68
+msgid "Start of the document"
+msgstr ""
+
+#: src/Admin/MenuWarning.php:22
+msgid "The menu of this site can list new pages by itself. After publishing, the pages of this document may appear in it."
+msgstr ""
+
+#: src/Admin/MenuWarning.php:23
+msgid "Check the menu"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:50
+msgid "The file is being read. Keep this page open. If you close it, the reading waits and goes on when you come back."
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:92
+msgid "The preview could not be shown. The reason is in the plugin log on the Diagnostics tab."
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:101
+msgid "Your changes to the list of pages will be lost. Go on?"
+msgstr ""
+
+#. translators: %s: number of pages.
+#: src/Admin/PreviewScreen.php:116
+#, php-format
+msgid "Pages to create: %s"
+msgstr ""
+
+#. translators: %s: number of pages.
+#: src/Admin/PreviewScreen.php:116
+#, php-format
+msgid "Pages in the document: %s"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:120
+msgid "Preparing..."
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:120
+msgid "Create pages"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:120
+msgid "Update pages"
+msgstr ""
+
+#. translators: %s: title of a document.
+#: src/Admin/PreviewScreen.php:141
+msgid "Choose how to split the document and where to put it."
+msgstr ""
+
+#. translators: %s: title of a document.
+#: src/Admin/PreviewScreen.php:141
+#, php-format
+msgid "New version of \"%s\". The document is split the same way as the last time."
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:145
+msgid "Start a new page at"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:154
+msgid "Create as"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:172
+msgid "Keep the numbers of headings in page titles"
+msgstr ""
+
+#. translators: %s: number of lines.
+#: src/Admin/PreviewScreen.php:180
+#, php-format
+msgid "Treat short bold lines as headings (found: %s)"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:195
+msgid "Status of the pages"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:195
+msgid "Status of new pages"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:219
+msgid "Edit the pages in"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:221
+msgid "WordPress editor"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:226
+msgid "New versions of the file keep this choice."
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:234
+msgid "Hidden from visitors until you publish them."
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:235
+msgid "Waiting for review, hidden from visitors."
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:236
+msgid "Only administrators and editors see them."
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:237
+msgid "Open to visitors once all pages are ready."
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:250
+msgid "No parent, at the top level"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:262
+msgid "Put under"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:279
+msgid "Untick a page to leave it out with everything under it. Titles can be changed right here."
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:280
+msgid "Untick a page to leave it out with everything under it. If it is on the site already, it stays there as it is."
+msgstr ""
+
+#. translators: %s: title of a page.
+#: src/Admin/PreviewScreen.php:287
+#, php-format
+msgid "Title of the page \"%s\""
+msgstr ""
+
+#. translators: %s: title of a page.
+#: src/Admin/PreviewScreen.php:300
+#, php-format
+msgid "Import the page \"%s\""
+msgstr ""
+
+#. translators: %s: number of places to check by hand.
+#: src/Admin/PreviewScreen.php:313
+#, php-format
+msgid "To check: %s"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:316
+msgid "Only a list of pages"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:328
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:337
+msgid "Back to the documents"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:346
+msgid "Do not split"
+msgstr ""
+
+#: src/Admin/PreviewScreen.php:347
+msgid "Heading 1"
+msgstr ""
+
+#. translators: %d: level of a heading, 2 to 9.
+#: src/Admin/PreviewScreen.php:349
+#, php-format
+msgid "Headings 1 to %d"
+msgstr ""
+
+#: src/Admin/ProgressCard.php:31
+msgid "Working..."
+msgstr ""
+
+#: src/Admin/ProgressCard.php:32
+msgid "Paused"
+msgstr ""
+
+#: src/Admin/ProgressCard.php:33
+msgid "No connection to the site, trying again..."
+msgstr ""
+
+#: src/Admin/ProgressCard.php:35
+msgid "Progress"
+msgstr ""
+
+#: src/Admin/ProgressCard.php:43
+msgid "Continue"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:80
+msgid "Import"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:129
+msgid "You are not allowed to open this page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:136
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:137
+msgid "Diagnostics"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:142
+msgid "The site did not answer. Check the connection and try again."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:146
+msgid "Document Import"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:147
+msgid "Turns documents into linked pages"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:151
+#: src/Kernel/Health/SiteHealth.php:129
+msgid "Safe mode"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:153
+msgid "Running"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:159
+msgid "Plugin sections"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:186
+msgid "Import is off, because the plugin is in safe mode after an error."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:188
+#: src/Kernel/Health/ErrorNotice.php:93
+#: src/Kernel/Health/ErrorNotice.php:126
+#: src/Kernel/Health/SiteHealth.php:98
+msgid "Open diagnostics"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:208
+msgid "The import is undone."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:230
+#: src/Api/ImportController.php:216
+msgid "Saved."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:238
+msgid "Delete all plugin data and logs when the plugin is deleted, the imported pages stay"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:246
+msgid "General"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:247
+msgid "Changes apply right after saving."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:258
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:25
+msgid "What is going to change"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:28
+msgid "No section of the last version was found in this file. Check that this is the right document."
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:36
+msgid "No longer in the file, the pages stay on the site"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:53
+msgid "Left out before"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:54
+msgid "New"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:55
+msgid "Updated"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:56
+msgid "Changed in both places"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:57
+msgid "Edited on the site, stays"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:80
+msgid "On the site now"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:81
+msgid "In the new file"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:86
+msgid "The text is the same in both versions, only links, pictures or formatting differ."
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:90
+msgid "Take from the file"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:91
+msgid "Keep the site version"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:104
+msgid "Pages that are no longer in the file"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:121
+#: src/Admin/UpdateSummary.php:152
+msgid "Changed both on the site and in the file"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:122
+msgid "Choose which text to use. If you change nothing, the site version stays."
+msgstr ""
+
+#. translators: %s: title of a page.
+#: src/Admin/UpdateSummary.php:131
+#, php-format
+msgid "Text of the page \"%s\""
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:133
+msgid "Site"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:134
+msgid "File"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:136
+msgid "Comparing..."
+msgstr ""
+
+#. translators: %s: title of a page.
+#: src/Admin/UpdateSummary.php:138
+#, php-format
+msgid "Compare the versions of \"%s\""
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:139
+msgid "Compare"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:150
+msgid "New, with the status chosen above"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:151
+msgid "Updated from the file, on published pages visitors see it right away"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:153
+msgid "Edited on the site, the edits stay"
+msgstr ""
+
+#: src/Admin/UpdateSummary.php:154
+msgid "Without changes"
+msgstr ""
+
+#: src/Admin/UploadForm.php:20
+msgid "Choose a file or paste a link."
+msgstr ""
+
+#: src/Admin/UploadForm.php:20
+msgid "Uploading..."
+msgstr ""
+
+#: src/Admin/UploadForm.php:23
+msgid "File of the document"
+msgstr ""
+
+#: src/Admin/UploadForm.php:27
+msgid "Word (.docx), PDF, Markdown (.md) or a .zip with Markdown files and pictures."
+msgstr ""
+
+#: src/Admin/UploadForm.php:31
+msgid "Or a link"
+msgstr ""
+
+#: src/Admin/UploadForm.php:34
+msgid "A Google document open to anyone with the link, or a direct link to a file."
+msgstr ""
+
+#: src/Admin/UploadForm.php:37
+msgid "Reading the file..."
+msgstr ""
+
+#: src/Admin/UploadForm.php:37
+msgid "Upload and compare"
+msgstr ""
+
+#: src/Admin/UploadForm.php:37
+msgid "Upload and preview"
+msgstr ""
+
+#: src/Admin/UploadForm.php:53
+msgid "Reading the PDF..."
+msgstr ""
+
+#: src/Admin/UploadForm.php:55
+msgid "This PDF has only pictures of pages, without a text. Recognize the text in a PDF program (OCR) and upload the result."
+msgstr ""
+
+#: src/Admin/UploadForm.php:56
+msgid "This PDF is protected with a password. Save a copy without it and upload the copy."
+msgstr ""
+
+#: src/Admin/UploadForm.php:57
+msgid "This PDF is damaged. Open it, save a new copy and upload the copy."
+msgstr ""
+
+#: src/Admin/UploadForm.php:58
+msgid "PDF files could not be read in this browser. Update it or use another one."
+msgstr ""
+
+#: src/Admin/UploadForm.php:59
+msgid "This PDF could not be read. If you have the original document, upload it instead."
+msgstr ""
+
+#: src/Api/ImportController.php:167
+msgid "The server did not take the file. Try again, and if it repeats, ask the hosting provider about the upload folder of PHP."
+msgstr ""
+
+#: src/Api/ImportController.php:197
+msgid "Nothing has changed: the pages are made from this very version of the document."
+msgstr ""
+
+#: src/Api/ImportController.php:232
+msgid "The uploaded file is not on the server any more. Choose it again."
+msgstr ""
+
+#: src/Api/ImportController.php:254
+msgid "The chosen place for the document does not exist any more. Reload the page and choose another one."
+msgstr ""
+
+#: src/Api/StatusController.php:54
+msgid "The status could not be read."
+msgstr ""
+
+#: src/Infrastructure/Import/ImportValues.php:46
+msgid "Formula from the document"
+msgstr ""
+
+#: src/Infrastructure/Import/ImportValues.php:47
+msgid "Chart from the document"
+msgstr ""
+
+#: src/Infrastructure/Import/ImportValues.php:48
+msgid "Diagram from the document"
+msgstr ""
+
+#: src/Infrastructure/Import/ImportValues.php:49
+msgid "Object from the document"
+msgstr ""
+
+#: src/Infrastructure/Import/ImportValues.php:50
+msgid "Picture from the document"
+msgstr ""
+
+#. translators: %s: title of a document.
+#: src/Infrastructure/Import/LinkMail.php:32
+#, php-format
+msgid "\"%s\" has changed at its source, and the pages on the site are updated."
+msgstr ""
+
+#. translators: 1 and 2: numbers of pages.
+#: src/Infrastructure/Import/LinkMail.php:34
+#, php-format
+msgid "New pages: %1$s, updated: %2$s."
+msgstr ""
+
+#. translators: %s: number of pages.
+#: src/Infrastructure/Import/LinkMail.php:39
+#, php-format
+msgid "Changed both on the site and in the document, the text of the site stays: %s. Compare these pages with the document yourself."
+msgstr ""
+
+#. translators: %s: title of a document.
+#: src/Infrastructure/Import/LinkMail.php:44
+#, php-format
+msgid "Pages of \"%s\" are updated"
+msgstr ""
+
+#. translators: %s: title of a document.
+#: src/Infrastructure/Import/LinkMail.php:54
+#, php-format
+msgid "\"%s\" has changed"
+msgstr ""
+
+#. translators: %s: title of a document.
+#: src/Infrastructure/Import/LinkMail.php:57
+#, php-format
+msgid "\"%s\" has changed at its source. The pages on the site are not updated yet. Look at the changes and update the pages here, the link works for three days:"
+msgstr ""
+
+#. translators: %s: title of a document.
+#: src/Infrastructure/Import/LinkMail.php:67
+#, php-format
+msgid "\"%s\" cannot be updated"
+msgstr ""
+
+#. translators: %s: title of a document.
+#: src/Infrastructure/Import/LinkMail.php:70
+#, php-format
+msgid "\"%s\" could not be updated from its link several times in a row."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:90
+msgid "There is no log for this day."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:115
+msgid "Logging and alerts"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:116
+msgid "Errors and warnings are always logged. Debug logging also records successful steps and switches itself off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:126
+#: src/Kernel/Admin/Diagnostics.php:228
+msgid "Recent errors"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:131
+msgid "Log"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:146
+#: src/Kernel/Admin/Diagnostics.php:158
+msgid "Safe mode is on"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:146
+msgid "Set in wp-config.php. Import is off until the constant is removed."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:152
+msgid "Safe mode is off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:152
+msgid "No repeated errors, every feature runs."
+msgstr ""
+
+#. translators: 1: date and time, 2: where the errors happened
+#: src/Kernel/Admin/Diagnostics.php:163
+#, php-format
+msgid "Since %1$s after repeated errors in %2$s. Import is off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:172
+msgid "Turn it off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:182
+#: src/Kernel/Admin/Diagnostics.php:315
+#: src/Kernel/Health/SiteHealth.php:132
+msgid "Debug logging"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:183
+msgid "Errors and warnings are always logged. Debug logging also records successful steps and switches itself off. Keys and card data are never written."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:191
+msgid "Apply"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:202
+msgid "Error digest"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:203
+msgid "One email a day when critical errors happen, nothing on quiet days."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:210
+msgid "Send the digest"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:213
+msgid "Email"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:229
+msgid "Errors and warnings of the plugin itself, the latest first."
+msgstr ""
+
+#. translators: %d: number of entries the list keeps.
+#: src/Kernel/Admin/Diagnostics.php:232
+#, php-format
+msgid "The list keeps the last %d, a repeat raises the count of its entry."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:245
+msgid "Safe mode is on, set in wp-config.php."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:251
+msgid "The plugin runs normally."
+msgstr ""
+
+#. translators: 1: date and time, 2: where the errors happened
+#: src/Kernel/Admin/Diagnostics.php:260
+#, php-format
+msgid "Safe mode is on since %1$s after repeated errors in %2$s. Import is off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:269
+msgid "Turn safe mode off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:282
+msgid "Send one email a day when critical errors happen"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:285
+msgid "Send to"
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Kernel/Admin/Diagnostics.php:302
+#: src/Kernel/Health/SiteHealth.php:118
+#, php-format
+msgid "On until %s"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:308
+#: src/Kernel/Health/SiteHealth.php:121
+#: src/Kernel/Health/SiteHealth.php:130
+msgid "Off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:309
+msgid "On for 1 hour"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:310
+msgid "On for 24 hours"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:311
+msgid "On for 7 days"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:317
+#: src/Kernel/Health/SiteHealth.php:115
+msgid "On, set in wp-config.php"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:337
+msgid "No errors or warnings so far."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:354
+#: src/Kernel/Admin/Diagnostics.php:363
+msgid "Time"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:355
+#: src/Kernel/Admin/Diagnostics.php:364
+msgid "Level"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:356
+#: src/Kernel/Admin/Diagnostics.php:365
+msgid "Message"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:357
+#: src/Kernel/Admin/Diagnostics.php:366
+msgid "Times"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:371
+msgid "Pages of recent errors"
+msgstr ""
+
+#. translators: 1: first entry on the page, 2: last entry on the page, 3: number of entries.
+#: src/Kernel/Admin/Diagnostics.php:375
+#, php-format
+msgid "Entries %1$d to %2$d of %3$d"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:381
+msgid "Newer"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:384
+msgid "Older"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:392
+msgid "Clear the list"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:409
+msgid "The log is kept by WooCommerce."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:411
+msgid "Open WooCommerce logs"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:420
+msgid "The log is empty."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:433
+msgid "Day"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:439
+msgid "Show"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:440
+msgid "Download"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:483
+#: src/Kernel/Health/ErrorNotice.php:106
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: 1: plugin name, 2: technical error message
+#: src/Kernel/BootFailure.php:30
+#, php-format
+msgid "%1$s could not start and is switched off. The rest of the site keeps working. Error: %2$s"
+msgstr ""
+
+#. translators: 1: site name, 2: plugin name
+#: src/Kernel/Health/ErrorDigest.php:79
+#, php-format
+msgid "[%1$s] %2$s reported critical errors"
+msgstr ""
+
+#. translators: 1: plugin name, 2: number of errors, 3: list of errors, 4: link to the diagnostics screen
+#: src/Kernel/Health/ErrorDigest.php:86
+#, php-format
+msgid ""
+"%1$s logged %2$d critical error in the last day.\n"
+"\n"
+"%3$s\n"
+"\n"
+"Details and the log: %4$s"
+msgid_plural ""
+"%1$s logged %2$d critical errors in the last day.\n"
+"\n"
+"%3$s\n"
+"\n"
+"Details and the log: %4$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name, 2: number of errors, 3: latest error message
+#: src/Kernel/Health/ErrorNotice.php:79
+#, php-format
+msgid "%1$s logged %2$d error in the last 24 hours. Latest: %3$s"
+msgid_plural "%1$s logged %2$d errors in the last 24 hours. Latest: %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Kernel/Health/ErrorNotice.php:95
+msgid "Dismiss"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/ErrorNotice.php:119
+#, php-format
+msgid "%s is in safe mode after repeated errors. Import is off, the rest of the site works. Check the diagnostics, fix the cause and turn safe mode off."
+msgstr ""
+
+#: src/Kernel/Health/ErrorNotice.php:137
+msgid "Debug logging is on, set in wp-config.php."
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Kernel/Health/ErrorNotice.php:141
+#, php-format
+msgid "Debug logging is on until %s."
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:69
+#, php-format
+msgid "%s reports no errors"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:71
+#, php-format
+msgid "%s reported errors in the last 24 hours"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:73
+#, php-format
+msgid "%s reported warnings in the last 24 hours"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:76
+msgid "The plugin keeps its own log of errors and warnings."
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:79
+msgid "Safe mode is on: import is off until the cause is fixed and safe mode is turned off on the diagnostics screen."
+msgstr ""
+
+#. translators: %s: error message
+#: src/Kernel/Health/SiteHealth.php:85
+#, php-format
+msgid "Latest: %s"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:127
+msgid "Version"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:130
+msgid "On"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:134
+msgid "Log location"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:135
+msgid "WooCommerce logs"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:139
+msgid "Errors in the last 24 hours"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:143
+msgid "Latest warning or error"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:144
+msgid "None"
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/Kernel/Privacy.php:47
+#, php-format
+msgid "The plugin keeps a technical log of errors and warnings so the administrators can fix problems. The log holds numbers of imports, documents and pages and error messages. It does not hold the text of documents, names of people or email addresses. Log entries are deleted after %d day."
+msgid_plural "The plugin keeps a technical log of errors and warnings so the administrators can fix problems. The log holds numbers of imports, documents and pages and error messages. It does not hold the text of documents, names of people or email addresses. Log entries are deleted after %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: list of user roles.
+#: src/Kernel/Privacy.php:62
+#, php-format
+msgid "Only users with these roles can read the logs: %s."
+msgstr ""
+
+#: src/Requirements.php:81
+msgid "Plugin cannot be activated"
+msgstr ""
+
+#. translators: 1: plugin name, 2: comma separated list of requirements
+#: src/Requirements.php:107
+#, php-format
+msgid "%1$s is not running. It needs %2$s."
+msgstr ""

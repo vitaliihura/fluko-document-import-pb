@@ -1,0 +1,312 @@
+// Styles of this plugin only. Shared Fluko components (hero, tabs, cards,
+// fields, checkboxes, buttons, tables) come from fluko-admin-ui.css, which
+// loads first as a dependency, see styles/_admin-ui.scss.
+
+.fluko-docimport__settings {
+    max-width: 780px;
+}
+
+// Components of the kit set their own display and would beat the attribute.
+.fluko-docimport [hidden] {
+    display: none !important;
+}
+
+.fluko-docimport .fluko-admin__message {
+    p {
+        margin: 0;
+        padding: 0;
+    }
+}
+
+// The message about a failed upload comes after the button.
+.fluko-docimport__upload + .fluko-admin__message {
+    margin-block-start: var(--fluko-admin-space-4);
+}
+
+.fluko-docimport__upload {
+    display: grid;
+    justify-items: start;
+    gap: var(--fluko-admin-space-4);
+    max-width: 560px;
+
+    .fluko-admin__field {
+        width: 100%;
+    }
+
+    // A long translation wraps instead of stretching the card on a phone.
+    .fluko-btn {
+        max-width: 100%;
+        white-space: normal;
+    }
+}
+
+.fluko-docimport .fluko-meter {
+    margin-block-end: var(--fluko-admin-space-4);
+}
+
+.fluko-docimport__row-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--fluko-admin-space-2);
+}
+
+.fluko-docimport__link {
+    overflow-wrap: anywhere;
+}
+
+.fluko-docimport__watch {
+    display: grid;
+    gap: var(--fluko-admin-space-4);
+}
+
+.fluko-docimport__options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+    gap: var(--fluko-admin-space-4);
+    // The hint under one field must not stretch the others.
+    align-items: start;
+    max-width: 960px;
+
+    + .fluko-admin__message {
+        margin-top: var(--fluko-admin-space-4);
+    }
+
+    .fluko-field,
+    .fluko-select {
+        width: 100%;
+    }
+}
+
+.fluko-docimport__checks {
+    display: grid;
+    justify-items: start;
+    gap: var(--fluko-admin-space-2);
+    margin-block-start: var(--fluko-admin-space-4);
+}
+
+.fluko-admin .fluko-docimport__scroll {
+    max-height: min(560px, 65vh);
+}
+
+.fluko-docimport__tree {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.fluko-docimport__page {
+    display: flex;
+    align-items: center;
+    gap: var(--fluko-admin-space-3);
+    margin: 0;
+    padding: 6px var(--fluko-admin-space-3);
+    padding-inline-start: calc(
+        var(--fluko-admin-space-3) + var(--docimport-depth, 0) * 28px
+    );
+    border-block-end: 1px solid var(--fluko-admin-line);
+
+    &:last-child {
+        border: 0;
+    }
+
+    .fluko-field {
+        flex: 1 1 auto;
+        min-width: 0;
+        max-width: 640px;
+    }
+
+    .fluko-badge {
+        flex: none;
+        margin-inline-start: auto;
+    }
+
+    &.is-off .fluko-docimport__number {
+        color: var(--fluko-admin-text-muted);
+        text-decoration: line-through;
+    }
+
+    @media (max-width: 782px) {
+        flex-wrap: wrap;
+        gap: 6px var(--fluko-admin-space-2);
+        padding-inline: calc(var(--docimport-depth, 0) * 14px) 0;
+
+        .fluko-field {
+            flex-basis: 60%;
+        }
+
+        .fluko-badge {
+            margin-inline-start: 26px;
+        }
+    }
+}
+
+// The page of the document itself has no checkbox, its title lines up.
+.fluko-docimport__root {
+    flex: none;
+    width: 18px;
+}
+
+.fluko-docimport__number {
+    flex: none;
+    font-variant-numeric: tabular-nums;
+}
+
+.fluko-docimport__name {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.fluko-docimport__places {
+    margin-block-start: var(--fluko-admin-space-1);
+
+    summary {
+        color: var(--fluko-admin-link);
+        cursor: pointer;
+    }
+
+    ul {
+        max-height: 260px;
+        margin: var(--fluko-admin-space-2) 0 0;
+        overflow: auto;
+        list-style: disc;
+        padding-inline-start: 18px;
+    }
+
+    li {
+        margin: 0 0 4px;
+        overflow-wrap: anywhere;
+    }
+}
+
+.fluko-docimport__summary {
+    margin: 0 0 var(--fluko-admin-space-4);
+
+    li {
+        margin: 0 0 var(--fluko-admin-space-1);
+    }
+}
+
+.fluko-docimport__changes {
+    display: grid;
+    gap: var(--fluko-admin-space-2);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: grid;
+        grid-template-columns: 3rem 1fr;
+        align-items: baseline;
+        margin: 0;
+    }
+
+    b {
+        font-size: 18px;
+        font-variant-numeric: tabular-nums;
+    }
+}
+
+.fluko-docimport__changes + .fluko-docimport__places {
+    margin-block-start: var(--fluko-admin-space-4);
+}
+
+.fluko-docimport__conflicts {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--fluko-admin-space-2) var(--fluko-admin-space-3);
+        margin: 0;
+        padding: var(--fluko-admin-space-3) 0;
+        border-block-end: 1px solid var(--fluko-admin-line);
+    }
+
+    li:last-child {
+        padding-block-end: 0;
+        border: 0;
+    }
+
+    strong {
+        flex: 1 1 220px;
+    }
+}
+
+.fluko-admin.fluko-docimport__compare {
+    --fluko-admin-dialog-width: 1080px;
+}
+
+.fluko-docimport__diff {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: var(--fluko-admin-space-2) 2px;
+    table-layout: fixed;
+
+    th {
+        padding: 0 var(--fluko-admin-space-2) var(--fluko-admin-space-2);
+        text-align: start;
+    }
+
+    td {
+        padding: 6px var(--fluko-admin-space-2);
+        border-radius: 6px;
+        overflow-wrap: anywhere;
+        vertical-align: top;
+    }
+
+    .diff-deletedline {
+        background: var(--fluko-admin-warning-surface);
+    }
+
+    .diff-addedline {
+        background: var(--fluko-admin-success-surface);
+    }
+
+    del,
+    ins {
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    // One column on a phone: the site version, then the one from the file.
+    @media (max-width: 600px) {
+        &,
+        thead,
+        tbody,
+        tr,
+        th,
+        td {
+            display: block;
+        }
+
+        thead tr {
+            display: flex;
+            gap: var(--fluko-admin-space-2);
+        }
+
+        thead th {
+            flex: 1;
+            margin-block-end: var(--fluko-admin-space-2);
+            padding: 6px var(--fluko-admin-space-2);
+            border-radius: 6px;
+            background: var(--fluko-admin-warning-surface);
+        }
+
+        thead th + th {
+            background: var(--fluko-admin-success-surface);
+        }
+
+        td {
+            margin-block-end: 2px;
+        }
+
+        .diff-context + .diff-context,
+        td:not([class]) {
+            display: none;
+        }
+    }
+}
