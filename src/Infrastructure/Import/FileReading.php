@@ -30,6 +30,7 @@ final class FileReading
         private readonly ImportRepository $imports,
         private readonly WorkFolder $folder,
         private readonly DocumentStore $store,
+        private readonly ImportLock $lock,
         private readonly Logger $logger,
     ) {}
 
@@ -43,7 +44,7 @@ final class FileReading
 
         return $import->state !== ImportState::Reading
             ? new Progress($import->state, 1, 1, false)
-            : ImportLock::hold(
+            : $this->lock->hold(
                 $importId,
                 fn(): Progress => $this->work($import, $budget ?? new Budget()),
                 fn(): Progress => $this->progress($import, true),

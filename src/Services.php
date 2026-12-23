@@ -52,6 +52,7 @@ final class Services
         $c->set(Builder\Builders::class, static fn() => new Builder\Builders());
         $c->set(Import\ImageLibrary::class, static fn() => new Import\ImageLibrary());
         $c->set(Import\WorkFolder::class, static fn(Container $c) => new Import\WorkFolder($c->get(PluginInfo::class)));
+        $c->set(Import\ImportLock::class, static fn(Container $c) => new Import\ImportLock($c->get(Import\WorkFolder::class)));
         $c->set(Import\SourceReader::class, static fn(Container $c) => new Import\SourceReader(
             $c->get(Import\WorkFolder::class),
             $c->get(Import\DocumentStore::class),
@@ -61,6 +62,7 @@ final class Services
             $c->get(Storage\ImportRepository::class),
             $c->get(Import\WorkFolder::class),
             $c->get(Import\DocumentStore::class),
+            $c->get(Import\ImportLock::class),
             $c->get(Logger::class),
         ));
         $c->set(Import\UpdatePlanner::class, static fn(Container $c) => new Import\UpdatePlanner(
@@ -94,6 +96,7 @@ final class Services
             $c->get(Builder\Builders::class),
             $c->get(Import\ImageLibrary::class),
             $c->get(Import\WorkFolder::class),
+            $c->get(Import\ImportLock::class),
             $c->get(Logger::class),
         ));
         $c->set(Import\ImportUndo::class, static fn(Container $c) => new Import\ImportUndo(
@@ -103,6 +106,7 @@ final class Services
             $c->get(Import\PageStore::class),
             $c->get(Import\WorkFolder::class),
             $c->get(Import\ImportRunner::class),
+            $c->get(Import\ImportLock::class),
             $c->get(Logger::class),
         ));
         $c->set(Import\LinkDownloader::class, static fn(Container $c) => new Import\LinkDownloader(

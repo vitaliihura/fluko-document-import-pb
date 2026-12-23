@@ -230,7 +230,8 @@ final class DocumentRepository
         foreach ([ImportState::Reading, ImportState::Preview] as $state) {
             $wpdb->update(Tables::imports(), ['document_id' => 0], ['document_id' => $id, 'state' => $state->value]);
         }
-        $wpdb->query($wpdb->prepare('DELETE items FROM %i AS items INNER JOIN %i AS imports ON imports.id = items.import_id WHERE imports.document_id = %d', Tables::items(), Tables::imports(), $id));
+        // SQLite cannot delete with a join.
+        $wpdb->query($wpdb->prepare('DELETE FROM %i WHERE import_id IN (SELECT id FROM %i WHERE document_id = %d)', Tables::items(), Tables::imports(), $id));
         $wpdb->delete(Tables::imports(), ['document_id' => $id]);
         $wpdb->delete(Tables::pages(), ['document_id' => $id]);
         $wpdb->delete(Tables::documents(), ['id' => $id]);

@@ -49,6 +49,7 @@ final class ImportRunner
         private readonly Builders $builders,
         private readonly ImageLibrary $library,
         private readonly WorkFolder $folder,
+        private readonly ImportLock $lock,
         private readonly Logger $logger,
     ) {}
 
@@ -60,7 +61,7 @@ final class ImportRunner
         $this->package = null;
         $this->values = null;
 
-        return ImportLock::hold(
+        return $this->lock->hold(
             $importId,
             fn(): Progress => $this->work($importId, $budget ?? new Budget()),
             fn(): Progress => $this->progress($importId, true),

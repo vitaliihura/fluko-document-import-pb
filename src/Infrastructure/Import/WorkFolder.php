@@ -87,6 +87,36 @@ final class WorkFolder
         return $size;
     }
 
+    /**
+     * Locks a small file that belongs to an import. The file stays for the
+     * cleanup: deleting it here could take it from a request that waits.
+     *
+     * @return resource|null Close it to free the lock, null when another request holds it.
+     */
+    public function lock(int $importId)
+    {
+        $this->prepare();
+        $path = $this->path($this->info->slug . '-lock-' . $importId);
+        // phpcs:disable WordPress.WP.AlternativeFunctions.file_system_operations_fopen, WordPress.WP.AlternativeFunctions.file_system_operations_fclose, WordPress.WP.AlternativeFunctions.file_system_operations_touch -- WP_Filesystem has no locks.
+        $file = fopen($path, 'cb');
+
+        if ($file === false) {
+            throw new \RuntimeException('The lock file could not be created in the work folder.');
+        }
+
+        if (flock($file, LOCK_EX | LOCK_NB)) {
+            // The cleanup looks at the age.
+            touch($path);
+
+            return $file;
+        }
+
+        fclose($file);
+        // phpcs:enable
+
+        return null;
+    }
+
     /** Name of a file that arrived in pieces, null when there is none. */
     public function received(string $key): ?string
     {

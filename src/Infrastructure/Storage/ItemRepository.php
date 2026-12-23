@@ -188,7 +188,8 @@ final class ItemRepository
         global $wpdb;
 
         $wpdb->query($wpdb->prepare(
-            'DELETE items FROM %i AS items INNER JOIN %i AS imports ON imports.id = items.import_id WHERE imports.document_id = %d AND imports.id <> %d',
+            // SQLite cannot delete with a join.
+            'DELETE FROM %i WHERE import_id IN (SELECT id FROM %i WHERE document_id = %d AND id <> %d)',
             Tables::items(),
             Tables::imports(),
             $documentId,

@@ -35,6 +35,7 @@ final class ImportUndo
         private readonly PageStore $pages,
         private readonly WorkFolder $folder,
         private readonly ImportRunner $runner,
+        private readonly ImportLock $lock,
         private readonly Logger $logger,
     ) {}
 
@@ -78,7 +79,7 @@ final class ImportUndo
      */
     public function step(int $importId, bool $withEdited, ?Budget $budget = null): Progress
     {
-        return ImportLock::hold(
+        return $this->lock->hold(
             $importId,
             fn(): Progress => $this->work($this->import($importId), $withEdited, $budget ?? new Budget()),
             fn(): Progress => $this->runner->progress($importId, true),

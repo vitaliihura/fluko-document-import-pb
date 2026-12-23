@@ -20,11 +20,13 @@ final class DeletedPages implements Module
 
     public function register(): void
     {
-        $this->hooks->action('deleted_post', function (int $id, \WP_Post $post): void {
-            if (! is_post_type_hierarchical($post->post_type)) {
+        // Other plugins run this action too, the number may come as a string.
+        $this->hooks->action('deleted_post', function (mixed $id, mixed $post): void {
+            if (! is_numeric($id) || ! $post instanceof \WP_Post || ! is_post_type_hierarchical($post->post_type)) {
                 return;
             }
 
+            $id = (int) $id;
             $page = $this->documents->page($id);
 
             if ($page === null) {
